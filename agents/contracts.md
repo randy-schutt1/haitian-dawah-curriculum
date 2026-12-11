@@ -35,7 +35,7 @@ Your final JSON block is one object. Leave out the arrays you don't produce.
   "url": "direct link you opened",
   "platform": "youtube | facebook | tiktok | instagram | radio | website | other",
   "duration_min": 0,
-  "transcript": "captions | auto-captions | text | none",
+  "transcript": "captions | auto-captions | machine-transcript | text | none",
   "reviewed": "full | partial | not-reviewed",
   "topics": ["from the topic list"],
   "why": "one line: why this source matters for the brief",
@@ -54,7 +54,7 @@ Your final JSON block is one object. Leave out the arrays you don't produce.
   "gloss_en": "faithful English rendering",
   "topics": ["from the topic list"],
   "scripture_cited": ["as the speaker cited it, e.g. \"Jan 14:6\""],
-  "heard_as": "read | heard | auto-captions",
+  "heard_as": "read | heard | captions | auto-captions | machine-transcript",
   "confidence": "high | medium | low"
 }
 ```
@@ -99,6 +99,8 @@ Insight types:
 }
 ```
 `status` is always `proposed` from you; the Haitian Creole Linguist approves entries.
+
+`machine-transcript` means the words came from a speech-recognition model (Agent Hub transcribes Kreyòl audio that has no real captions). Treat its wording as approximate: names, Bible references and some words may be wrong.
 
 ## Topic list (for sources and excerpts)
 god-nature, trinity, jesus-divinity, holy-spirit, prophets, scripture, salvation, blood-of-jesus, spiritual-warfare, deliverance, demons-jinn, angels, vodou-lwa, curses-protection, healing-miracles, prophecy-tongues, prayer-fasting, death-afterlife, heaven-paradise, hell, judgment, resurrection, islam-muslims, identity-culture, suffering-hope, prosperity, morality, other
