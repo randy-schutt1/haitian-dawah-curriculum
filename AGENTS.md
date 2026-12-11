@@ -1,0 +1,41 @@
+# Haitian Dawah Curriculum
+
+A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians shaped by Pentecostal and charismatic Christianity, delivered in Haitian Creole. A team of 13 agents writes it; the team is meant to run in Agent Hub (`~/projects/apps/agent-hub`). The roster and build order come from the owner's spreadsheet "Agent roster and build tracker" (made in Claude Cowork, 2026-12-11).
+
+## Layout
+- `agents/shared/mission.md`: the mission, audience and Master Plan every agent gets.
+- `agents/shared/research-rules.md`: the rules for the four research agents.
+- `agents/contracts.md`: Step 0, the shared records (Source Record, Excerpt, Insight, Glossary Entry) and the JSON envelope each agent's answer ends with.
+- `agents/roles/<role>.md`: one file per agent: identity, input, workflow, output template, self-check.
+- `agents/gemini/NN-<role>.prompt.md`: paste-ready prompts, built by `scripts/build-prompts.sh`. Don't edit these by hand; edit the parts and rebuild (`--check` reports stale ones).
+- `research/inbox/`: raw answers from research agents, one file per run, named `YYYY-MM-DD-<role>.md`.
+
+## Team
+| # | Agent | Module | Reports to | Model |
+|---|---|---|---|---|
+| 1 | Scout | Research | Research Manager | Gemini |
+| 2 | Ethnographer | Research | Research Manager | Gemini |
+| 3 | Comparative Theologian | Research | Research Manager | Gemini |
+| 4 | Lexicographer | Research | Research Manager | Gemini |
+| 5 | Research Manager | Research | Director | not decided |
+| 6 | Dawah Strategist | Strategy | Strategy Manager | not decided |
+| 7 | Scriptwriter | Strategy | Strategy Manager | ChatGPT (Codex) |
+| 8 | Strategy Manager | Strategy | Director | not decided |
+| 9 | Quranic Validator | Linguistic & Validation | Validation Manager | Claude |
+| 10 | Haitian Creole Linguist | Linguistic & Validation | Validation Manager | Claude |
+| 11 | Peer Reviewer | Linguistic & Validation | Validation Manager | Claude |
+| 12 | Validation Manager | Linguistic & Validation | Director | not decided |
+| 13 | Director | Orchestration | (none) | Claude |
+
+Owner's rule: research agents on Gemini, reviewer and linguist on Claude, drafter on ChatGPT; the Director is Claude.
+
+## Rules that hold for every agent (from the spreadsheet)
+- The Comparative Theologian represents Christian beliefs fairly, in their strongest form.
+- The Lexicographer's glossary is shared with the Scriptwriter and the Creole Linguist.
+- The Quranic Validator never quotes from memory; it checks the English script and the Creole back-check.
+- Review order: Validator → human scholar → Creole Linguist → Validator back-check → Peer Reviewer.
+
+## Related folders
+- Glossary seed: `~/projects/apps/Islamic Apps/islam-limye-ayiti/Vokabilè_Islamik_Ayisyen.xlsx`.
+- Kreyòl speech-to-text: `~/projects/infrastructure/creole-stt`.
+- Imam-reviewed Kreyòl renderings of the Qur'an: `~/projects/apps/Islamic Apps/quran-creole-translation-platform`.
