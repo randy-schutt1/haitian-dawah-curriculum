@@ -16,6 +16,7 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 - `agents/roles/scriptwriter.md`: the Scriptwriter's role and script format (scripture only as placeholders: `[QURAN 112:1-4]`, `[HADITH …]`, `[BIBLE …]`).
 - `agents/roles/strategy-manager.md`: the Strategy Manager's planning rules and review format. A review sits beside its draft as `drafts/<lesson>/<draft>.review.json` and `.review.md`.
 - `agents/roles/quranic-validator.md`: the Quranic Validator's role (English validation before the human scholar, and Kreyòl back-check after the Creole Linguist). Outputs sit beside the draft as `<draft>.validation.json/.md`, `<draft>.validated.json/.md`, `<draft>.scholar.json` (human scholar gate — never written by an agent), and `<draft>.backcheck.json/.md`.
+- `agents/roles/creole-linguist.md`: the Haitian Creole Linguist's role (transcreates scholar-approved English scripts into Kreyòl and approves Lisan's glossary proposals). Outputs sit beside the draft as `<draft>.ht.json` and `.ht.md`.
 - `drafts/<lesson>/<date>-<run>.md` + `.json`: the Scriptwriter's English drafts, one lesson per run, awaiting the Quranic Validator.
 
 ## Team
@@ -30,7 +31,7 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 | 7 | Scriptwriter (Khatib) | Strategy | Strategy Manager | ChatGPT (Codex) |
 | 8 | Strategy Manager (Mudabbir) | Strategy | Director | Claude |
 | 9 | Quranic Validator (Mutqin) | Linguistic & Validation | Validation Manager | Claude |
-| 10 | Haitian Creole Linguist | Linguistic & Validation | Validation Manager | Claude |
+| 10 | Haitian Creole Linguist (Baligh) | Linguistic & Validation | Validation Manager | Claude |
 | 11 | Peer Reviewer | Linguistic & Validation | Validation Manager | Claude |
 | 12 | Validation Manager | Linguistic & Validation | Director | not decided |
 | 13 | Director | Orchestration | (none) | Claude |
