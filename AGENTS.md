@@ -30,16 +30,16 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 | 3 | Comparative Theologian | Research | Research Manager | Gemini |
 | 4 | Lexicographer | Research | Research Manager | Gemini |
 | 5 | Research Manager (Naqib) | Research | Director | Gemini |
-| 6 | Dawah Strategist (Murshid) | Strategy | Strategy Manager | Claude |
+| 6 | Dawah Strategist (Murshid) | Strategy | Strategy Manager | ChatGPT (Codex) |
 | 7 | Scriptwriter (Khatib) | Strategy | Strategy Manager | ChatGPT (Codex) |
-| 8 | Strategy Manager (Mudabbir) | Strategy | Director | Claude |
+| 8 | Strategy Manager (Mudabbir) | Strategy | Director | ChatGPT (Codex) |
 | 9 | Quranic Validator (Mutqin) | Linguistic & Validation | Validation Manager | Claude |
 | 10 | Haitian Creole Linguist (Baligh) | Linguistic & Validation | Validation Manager | Claude |
 | 11 | Peer Reviewer (Adib) | Linguistic & Validation | Validation Manager | Claude |
 | 12 | Validation Manager (Mushrif) | Linguistic & Validation | Director | Gemini |
 | 13 | Director (Qayyim) | Orchestration | (none) | Claude |
 
-Owner's rule: research agents on Gemini, reviewer and linguist on Claude, drafter on ChatGPT; the Director is Claude.
+Owner's rule: research agents and Validation Manager on Gemini (Hydrogen/Neon), Strategy module on ChatGPT (Codex Terra/Luna), Linguistic & Validation specialists on Claude (Sonnet/Haiku); the Director is Claude Opus.
 
 ## Rules that hold for every agent (from the spreadsheet)
 - The Comparative Theologian represents Christian beliefs fairly, in their strongest form.
