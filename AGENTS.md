@@ -13,6 +13,8 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 - `research/dossiers/<round>.json` + `.md`: the Research Manager's dossier for each research round.
 - `agents/roles/dawah-strategist.md`: the Dawah Strategist's role, including the Lesson format (it isn't in `contracts.md`, since only he and the Strategy module use it).
 - `strategy/series.json`: the current teaching arc (lessons in order); every version is kept in `strategy/series/<date>-<run>.json` + `.md`.
+- `agents/roles/scriptwriter.md`: the Scriptwriter's role and script format (scripture only as placeholders: `[QURAN 112:1-4]`, `[HADITH …]`, `[BIBLE …]`).
+- `drafts/<lesson>/<date>-<run>.md` + `.json`: the Scriptwriter's English drafts, one lesson per run, awaiting the Quranic Validator.
 
 ## Team
 | # | Agent | Module | Reports to | Model |
@@ -23,7 +25,7 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 | 4 | Lexicographer | Research | Research Manager | Gemini |
 | 5 | Research Manager (Naqib) | Research | Director | Gemini |
 | 6 | Dawah Strategist (Murshid) | Strategy | Strategy Manager | Claude |
-| 7 | Scriptwriter | Strategy | Strategy Manager | ChatGPT (Codex) |
+| 7 | Scriptwriter (Khatib) | Strategy | Strategy Manager | ChatGPT (Codex) |
 | 8 | Strategy Manager | Strategy | Director | not decided |
 | 9 | Quranic Validator | Linguistic & Validation | Validation Manager | Claude |
 | 10 | Haitian Creole Linguist | Linguistic & Validation | Validation Manager | Claude |
