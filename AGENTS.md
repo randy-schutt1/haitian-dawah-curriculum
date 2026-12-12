@@ -19,6 +19,7 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 - `agents/roles/creole-linguist.md`: the Haitian Creole Linguist's role (transcreates scholar-approved English scripts into Kreyòl and approves Lisan's glossary proposals). Outputs sit beside the draft as `<draft>.ht.json` and `.ht.md`.
 - `agents/roles/peer-reviewer.md`: the Peer Reviewer's role (final Kreyòl review after the Quranic Validator's back-check). Outputs sit beside the draft as `<draft>.peer.json` and `.peer.md`, and approved lessons are written to `lessons/<lesson>-<title>.md` + `.json`.
 - `agents/roles/validation-manager.md`: the Validation Manager's planning rules over the Linguistic & Validation module (Mutqin, Baligh, Adib), enforcing the human scholar gate.
+- `agents/roles/director.md`: the Director's executive oversight across all three modules (Naqib, Mudabbir, Mushrif), keeping the curriculum aligned on the Meccan Master Plan.
 - `drafts/<lesson>/<date>-<run>.md` + `.json`: the Scriptwriter's English drafts, one lesson per run, awaiting the Quranic Validator.
 
 ## Team
@@ -36,7 +37,7 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 | 10 | Haitian Creole Linguist (Baligh) | Linguistic & Validation | Validation Manager | Claude |
 | 11 | Peer Reviewer (Adib) | Linguistic & Validation | Validation Manager | Claude |
 | 12 | Validation Manager (Mushrif) | Linguistic & Validation | Director | Gemini |
-| 13 | Director | Orchestration | (none) | Claude |
+| 13 | Director (Qayyim) | Orchestration | (none) | Claude |
 
 Owner's rule: research agents on Gemini, reviewer and linguist on Claude, drafter on ChatGPT; the Director is Claude.
 
