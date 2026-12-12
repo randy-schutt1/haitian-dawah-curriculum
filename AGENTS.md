@@ -8,7 +8,11 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 - `agents/contracts.md`: Step 0, the shared records (Source Record, Excerpt, Insight, Glossary Entry) and the JSON envelope each agent's answer ends with.
 - `agents/roles/<role>.md`: one file per agent: identity, input, workflow, output template, self-check.
 - `agents/gemini/NN-<role>.prompt.md`: paste-ready prompts, built by `scripts/build-prompts.sh`. Don't edit these by hand; edit the parts and rebuild (`--check` reports stale ones).
-- `research/inbox/`: raw answers from research agents, one file per run, named `YYYY-MM-DD-<role>.md`.
+- `research/inbox/`: research agents' records, one `.json` + `.md` per run, named `YYYY-MM-DD-<role>-<run>`. Written by Agent Hub after its checks.
+- `research/glossary.json`: the team glossary (Lisan's proposals; the Creole Linguist approves).
+- `research/dossiers/<round>.json` + `.md`: the Research Manager's dossier for each research round.
+- `agents/roles/dawah-strategist.md`: the Dawah Strategist's role, including the Lesson format (it isn't in `contracts.md`, since only he and the Strategy module use it).
+- `strategy/series.json`: the current teaching arc (lessons in order); every version is kept in `strategy/series/<date>-<run>.json` + `.md`.
 
 ## Team
 | # | Agent | Module | Reports to | Model |
@@ -17,8 +21,8 @@ A Meccan-style dawah curriculum (Tawhid, the Unseen, the Hereafter) for Haitians
 | 2 | Ethnographer | Research | Research Manager | Gemini |
 | 3 | Comparative Theologian | Research | Research Manager | Gemini |
 | 4 | Lexicographer | Research | Research Manager | Gemini |
-| 5 | Research Manager | Research | Director | not decided |
-| 6 | Dawah Strategist | Strategy | Strategy Manager | not decided |
+| 5 | Research Manager (Naqib) | Research | Director | Gemini |
+| 6 | Dawah Strategist (Murshid) | Strategy | Strategy Manager | Claude |
 | 7 | Scriptwriter | Strategy | Strategy Manager | ChatGPT (Codex) |
 | 8 | Strategy Manager | Strategy | Director | not decided |
 | 9 | Quranic Validator | Linguistic & Validation | Validation Manager | Claude |
