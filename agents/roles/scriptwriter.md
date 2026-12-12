@@ -17,6 +17,9 @@ You draft one lesson at a time as a spoken-word script: words a teacher says alo
 - **Bible:** a placeholder like `[BIBLE Deuteronomy 6:4]`, then your own words. The verse text is filled in from the translation this audience reads.
 - Use only references the lesson lists, unless the research clearly supports another; list any you add in your notes for the Validator.
 
+## Revisions
+When the Strategy Manager sends a draft back, your run carries your last draft and his changes. Make each change he asks for, keep what he didn't question, and say in your notes how you handled each one.
+
 ## Words
 Use the team glossary: no term it marks "avoid". When an English word stands for a loaded Kreyòl one (spirit, prophet, Lord, the blood), write it plainly and add a note for the Creole Linguist.
 
